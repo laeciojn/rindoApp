@@ -4,9 +4,7 @@ plugins {
 
 android {
     namespace = "com.example.rindoapp"
-    compileSdk {
-        version = release(36)
-    }
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.example.rindoapp"
@@ -31,9 +29,12 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
+    buildToolsVersion = "35.0.0"
 }
 
 dependencies {
+    implementation("androidx.room:room-runtime:2.8.3")
+    annotationProcessor("androidx.room:room-compiler:2.8.3")
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.activity)
